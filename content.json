@@ -599,9 +599,38 @@
     "img/show-mwwi0g3znj31.jpg": 1.3333,
     "img/show-mwwi10o36igw.jpg": 0.5625,
     "img/show-mwwi2hrzcpop.jpg": 0.5625,
-    "img/conoceme-mwwi9is4ifvg.jpg": 0.6683
+    "img/conoceme-mwwi9is4ifvg.jpg": 0.6683,
+    "img/anuncio-mxnvaa0rmwc4.jpg": 0.8
   },
   "board": [
+    {
+      "id": "amxnuqeqe",
+      "when": "",
+      "date": {
+        "es": "",
+        "en": ""
+      },
+      "title": {
+        "es": "‼️ALERTA DE SHOW‼️",
+        "en": "‼️SHOW ALERT‼️"
+      },
+      "subtitle": {
+        "es": "DIC 19, 9PM",
+        "en": "DIC 19th, 9PM"
+      },
+      "text": {
+        "es": "Que onda chiquillooo. Espero  te encuentres bien donde quiera que estés. Estás cordialmente invitadisimo a nuestra última presentación del año. Será éste Sábado a las 8pm y neta que no te lo quieres perder. Estará ABSTRACT REALIST y Sangram [bandas locales de Chicago] abriendo el show para nosotros. \n\n¿Dónde?: Burlington Bar, 3425 W Fullerton Ave\n\nPuertas abren: 8PM\nShow: 9PM\nJánne Moreno y su banda: 11PM\n\n¿Qué deberías traer? \nTus buenas vibras, ganas de bailar y amigos que entiendan tu cotorreo🌚\n\nTe veo ahí???👉🏽👈🏽",
+        "en": "Hello chiquillooo. I hope you are feeling great wherever you are. I'm here to invite you to our last performance of the year. It'll take place this Saturday at 8pm and trust me, you don't wanna miss it. We'll  have ABSTRACT REALIST and Sangram [local Chicago bands] opening up the show for us.\n\nWhere?: Burlington Bar, 3425 W Fullerton Ave\n\nDoors open: 8PM\nShow: 9PM\nJánne Moreno & the band: 11PM\n\nWhat should you bring?\nYour good vibes, energy to dance, and your best friends🌚\n\nWill I see you there???👉🏽👈🏽"
+      },
+      "images": [
+        "img/anuncio-mxnvaa0rmwc4.jpg"
+      ],
+      "link": "https://link.dice.fm/oa55bfb5507e?dice_id=oa55bfb5507e",
+      "fs": 17,
+      "fg": "#232323",
+      "bg": "#fefcdd",
+      "hidden": true
+    },
     {
       "id": "a-ejemplo",
       "when": "2026-11-16",
