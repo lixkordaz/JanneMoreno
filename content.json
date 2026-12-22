@@ -75,33 +75,30 @@
     "img/galeria-mwcrqit2eqkf.jpg"
   ],
   "shows": {
-    "upcoming": [
+    "upcoming": [],
+    "past": [
       {
-        "id": "umwa863lx",
         "when": "2026-12-19",
         "name": {
           "es": "Burlington Bar",
           "en": "Burlington Bar"
         },
-        "short": {
-          "es": "19 de diciembre",
-          "en": "December 19"
-        },
         "date": {
           "es": "Sábado 19 de diciembre de 2026",
           "en": "Saturday, December 19, 2026"
         },
-        "info": {
+        "desc": {
           "es": "Con:\nABSTRACT REALIST & Sangram",
           "en": "With:\nABSTRACT REALIST & Sangram"
         },
         "link": "https://link.dice.fm/oa55bfb5507e?dice_id=oa55bfb5507e",
-        "flyer": "img/flyer-mwa88eoet05o.jpg",
-        "icon": "",
-        "time": ""
-      }
-    ],
-    "past": [
+        "videos": "",
+        "photos": [
+          "img/flyer-mwa88eoet05o.jpg"
+        ],
+        "pos": "50% 35%",
+        "icon": ""
+      },
       {
         "when": "2026-11-23",
         "name": {
