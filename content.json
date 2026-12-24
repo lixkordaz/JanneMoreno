@@ -63,13 +63,13 @@
     }
   },
   "gallery": [
-    "g13",
+    "img/galeria-my0txaufcxfy.jpg",
     "g5",
-    "g8915",
-    "g9160",
     "img/galeria-mwcrq8np31kd.jpg",
+    "g13",
+    "g9160",
     "img/galeria-mwcrrfbj6obt.jpg",
-    "g3",
+    "g8915",
     "g8847",
     "g3b",
     "img/galeria-mwcrqit2eqkf.jpg"
@@ -515,7 +515,8 @@
       "img/conoceme-mwcri65nve3t.jpg",
       "img/conoceme-mwwhxor6n4dg.jpg",
       "img/conoceme-mwwi9is4ifvg.jpg",
-      "img/conoceme-my0twhiqt93e.jpg"
+      "img/conoceme-my0tzmnm74h1.jpg",
+      "img/conoceme-my0tzmnn6imb.jpg"
     ]
   },
   "texts": {
@@ -632,7 +633,10 @@
     "img/openmic-my0td8vyodwe.jpg": 1.768,
     "img/openmic-my0tdetdyoha.jpg": 1.7778,
     "img/openmic-my0tsxt38hpp.jpg": 1.768,
-    "img/conoceme-my0twhiqt93e.jpg": 1.5019
+    "img/conoceme-my0twhiqt93e.jpg": 1.5019,
+    "img/galeria-my0txaufcxfy.jpg": 1.5023,
+    "img/conoceme-my0tzmnm74h1.jpg": 0.4617,
+    "img/conoceme-my0tzmnn6imb.jpg": 1
   },
   "board": [
     {
