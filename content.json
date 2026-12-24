@@ -284,39 +284,14 @@
     "link": "",
     "past": [
       {
-        "when": "2026-11-13",
-        "name": {
-          "es": "Jacob Revels en Libros de la Luna",
-          "en": "Jacob Revels at Libros de la Luna"
-        },
-        "date": {
-          "es": "13 de noviembre del 2026",
-          "en": "November 13th, 2026"
-        },
-        "desc": {
-          "es": "Jacob Revels estuvo en Libros de la Luna y nos deleitó con sus composiciones originales usando el violín, guitarra y su voz. La noche de Noviembre 13 fue una de las mas llenas hasta la fecha. Gracias a todos los que estuvieron presentes✨",
-          "en": "Jacob Revels was at Libros de la Luna and performed some of his original compositions using the violin, guitar and his voice. The November 13th Open Mic has been one of the most packed at the moment. Thanks to the ones that were present✨"
-        },
-        "videos": "https://theoutermost.net/",
-        "photos": [
-          "img/openmic-my0tdetdyoha.jpg",
-          "img/openmic-my0tcrz59h7s.jpg",
-          "img/openmic-my0tbv73muhr.jpg",
-          "img/openmic-my0td8vyodwe.jpg",
-          "img/openmic-my0taner5e0m.jpg"
-        ],
-        "pos": "50% 35%",
-        "time": ""
-      },
-      {
         "when": "2026-10-09",
         "name": {
           "es": "Open mic con Marcela Ossa",
           "en": "Open mic with Marcela Ossa"
         },
         "date": {
-          "es": "9 de octubre del 2026",
-          "en": "October 9th, 2026"
+          "es": "9 de octubre de 2026",
+          "en": "October 9, 2026"
         },
         "desc": {
           "es": "Tuvimos la dicha de tener a Marcela Ossa quien interpretó composiciones originales y covers. Además Café CHIKÂWA nos acompañó asi como amigos y familiares que estuvieron presentes. ",
@@ -341,8 +316,8 @@
           "en": "Celebrating the Mexico's Independence Day"
         },
         "date": {
-          "es": "Septiembre 11 del 2026",
-          "en": "September 11th, 2026"
+          "es": "Septiembre 11",
+          "en": "September 11th"
         },
         "desc": {
           "es": "Honrramos nuestra bella nación cantando boleros y rancheras clásicas de México, interpretado por el duo de Jose Carrasquillo y su servidora. Además, Café CHIKÂWA tuvo un menú especial incorporando micheladas y Latte de Horchata. La noche fue todo un éxito✨",
@@ -624,12 +599,7 @@
     "img/show-mwwi2hrzcpop.jpg": 0.5625,
     "img/conoceme-mwwi9is4ifvg.jpg": 0.6683,
     "img/anuncio-mxnvaa0rmwc4.jpg": 0.8,
-    "img/show-mxyvfb5q7c7w.jpg": 1.4995,
-    "img/openmic-my0taner5e0m.jpg": 0.75,
-    "img/openmic-my0tbv73muhr.jpg": 1.3333,
-    "img/openmic-my0tcrz59h7s.jpg": 1.7778,
-    "img/openmic-my0td8vyodwe.jpg": 1.768,
-    "img/openmic-my0tdetdyoha.jpg": 1.7778
+    "img/show-mxyvfb5q7c7w.jpg": 1.4995
   },
   "board": [
     {
